@@ -19,3 +19,4 @@
 - [[Keys and Commands]]
 - [[FAQ]]
 - [[Building from Source]]
+- [[Contributing]]
