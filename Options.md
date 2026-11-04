@@ -8,11 +8,11 @@ The **Options** tab of the panel. Changes are saved immediately to `config/haulb
 
 | Option | Default |
 |---|---|
-| Pioche (pickaxe) | on |
-| Hache (axe) | on |
-| Épée (sword) | on |
-| Pelle (shovel) | off |
-| Matériau (material) | Pierre (stone) |
+| Pickaxe | on |
+| Axe | on |
+| Sword | on |
+| Shovel | off |
+| Material | Stone |
 
 The pickaxe is crafted anyway when the target blocks require one.
 
@@ -20,8 +20,8 @@ The pickaxe is crafted anyway when the target blocks require one.
 
 | Option | Default | Meaning |
 |---|---|---|
-| Rayon max | 192 | Maximum distance from the starting point, in blocks. |
-| Rentrer sous (coeurs) | 5 | Go home to heal below this many hearts. |
-| Manger sous (cuisses) | 7 | Eat below this many hunger points (drumsticks). |
-| Réserve pour ponts | 64 | Throwaway blocks kept for Baritone to bridge and pillar. |
-| Se défendre | on | Fight hostile mobs. |
+| Max radius | 192 | Maximum distance from the starting point, in blocks. |
+| Retreat below (hearts) | 5 | Go home to heal below this many hearts. |
+| Eat below (hunger) | 7 | Eat below this many hunger points (drumsticks). |
+| Bridging reserve | 64 | Throwaway blocks kept for Baritone to bridge and pillar. |
+| Fight back | on | Fight hostile mobs. |

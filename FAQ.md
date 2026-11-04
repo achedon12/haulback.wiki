@@ -18,5 +18,5 @@ Either a recipe is not unlocked in your recipe book yet, or an ingredient is mis
 **Can it get netherite or nether blocks?**
 Not yet. It stops at diamond tools and works in the dimension you start it in.
 
-**Is the interface available in English?**
-The panel is in French for now. Key names and commands are documented in English in this wiki.
+**Which languages does the interface support?**
+English and French. It follows the language set in Minecraft.

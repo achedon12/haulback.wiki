@@ -10,12 +10,12 @@ The bot stores everything it brings back in the **nearest chest that is not full
 
 Press `H` to open the panel.
 
-- **Blocs** tab: click blocks in the grid, adjust the quantity with `-` / `+` (Shift for steps of 1). See [[Block Mode]].
-- **Schematic** tab: pick a file, check the bill of materials, set the origin with **Ma position**. See [[Schematic Mode]].
+- **Blocks** tab: click blocks in the grid, adjust the quantity with `-` / `+` (Shift for steps of 1). See [[Block Mode]].
+- **Schematic** tab: pick a file, choose **Materials**, **Build** or **Both**, check the bill of materials, set the origin with **My position**. See [[Schematic Mode]].
 
 ## 3. Start
 
-Click **Lancer** (blocks) or **Tout lancer** / **Récolter et construire** (schematic). Close the panel and watch the HUD in the top-left corner.
+Click **Start gathering** (blocks) or the start button of the schematic tab. Close the panel and watch the HUD in the top-left corner.
 
 ![HUD](https://raw.githubusercontent.com/achedon12/haulback/main/docs/screenshots/hud-recolte.png)
 
@@ -26,4 +26,4 @@ Click **Lancer** (blocks) or **Tout lancer** / **Récolter et construire** (sche
 
 When the mission ends, the bot walks back to where you started it (point A) and the HUD shows the result for a few seconds.
 
-> The in-game interface is in French. Button names are given in French in this wiki so you can find them.
+> The interface follows your game language: English by default, French when Minecraft is set to French.
